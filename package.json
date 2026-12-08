@@ -40,7 +40,7 @@
     "lint-staged": "17.6.3",
     "prettier": "3.10.2",
     "typescript": "6.0.3",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.0"
   },
   "lint-staged": {
     "*.{js,mjs,ts,vue}": "pnpm lint:fix",
